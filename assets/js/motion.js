@@ -16,25 +16,22 @@
   var header = document.querySelector('.site-header');
   var progressBar = document.querySelector('.scroll-progress span');
 
-  /* ---------- Hero video ---------- */
-  var video = document.querySelector('.hero-video');
+  /* ---------- Hero background drift (CSS animation) ---------- */
+  var heroEl = document.querySelector('.hero');
   var pauseBtn = document.querySelector('.hero-pause');
-  var userPaused = reduce;
-  function syncVideo(visible) {
-    if (!video) return;
-    if (userPaused || !visible || document.hidden) video.pause();
-    else { var p = video.play(); if (p && p.catch) p.catch(function () {}); }
-    pauseBtn.classList.toggle('is-paused', video.paused || userPaused);
-    pauseBtn.setAttribute('aria-label', userPaused ? 'Play background video' : 'Pause background video');
+  function setPaused(paused) {
+    heroEl.classList.toggle('is-paused', paused);
+    pauseBtn.classList.toggle('is-paused', paused);
+    pauseBtn.setAttribute('aria-label', paused ? 'Play background animation' : 'Pause background animation');
   }
-  var heroVisible = true;
-  if (video) {
-    pauseBtn.addEventListener('click', function () { userPaused = !userPaused; syncVideo(heroVisible); });
-    document.addEventListener('visibilitychange', function () { syncVideo(heroVisible); });
+  if (heroEl && pauseBtn) {
+    if (reduce) pauseBtn.hidden = true;
+    pauseBtn.addEventListener('click', function () { setPaused(!heroEl.classList.contains('is-paused')); });
+    // Stop animating while the hero is off screen to save GPU work
     if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) { heroVisible = entries[0].isIntersecting; syncVideo(heroVisible); })
-        .observe(document.querySelector('.hero'));
-    } else syncVideo(true);
+      new IntersectionObserver(function (entries) { heroEl.classList.toggle('is-offscreen', !entries[0].isIntersecting); })
+        .observe(heroEl);
+    }
   }
 
   /* ---------- Split helpers ---------- */
@@ -164,9 +161,8 @@
     .add(enter('.hero-actions .btn', { y: 20, opacity: 0, duration: .7, stagger: .1, ease: 'power4.out' }), '-=.6')
     .from(['.scroll-cue', '.hero-pause'], { opacity: 0, duration: .6 }, '-=.3');
 
-  // Hero parallax: glass card drifts up and fades, video slowly zooms out
-  gsap.to('.hero-inner', { yPercent: -18, opacity: .2, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
-  gsap.fromTo('.hero-video', { scale: 1.08 }, { scale: 1.2, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+  // Hero parallax: only the glass card moves on scroll; the background keeps its own slow drift
+  gsap.to('.hero-inner', { yPercent: -18, opacity: .2, ease: 'none', force3D: true, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: .6 } });
 
   /* ---------- Generic fade-ups ---------- */
   gsap.utils.toArray('.fade-up').forEach(function (el) {

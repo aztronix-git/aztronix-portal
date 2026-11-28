@@ -149,9 +149,19 @@ svg:has(use) { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linec
 /* ---------- Hero ---------- */
 .hero { position: relative; min-height: 100svh; display: grid; place-items: center; padding: 7.5rem 1rem 5rem; color: #fff; overflow: hidden; isolation: isolate; background: var(--navy); }
 .hero-media { position: absolute; inset: 0; z-index: -1; }
-.hero-video { width: 100%; height: 100%; object-fit: cover; transform: scale(1.08); }
+.hero-bg {
+  width: 100%; height: 100%; object-fit: cover;
+  transform: translate3d(0, 0, 0) scale(1.04);
+  will-change: transform; backface-visibility: hidden;
+  animation: hero-drift 26s ease-in-out infinite alternate;
+}
+.hero.is-paused .hero-bg, .hero.is-offscreen .hero-bg { animation-play-state: paused; }
+@keyframes hero-drift {
+  from { transform: translate3d(0, 0, 0) scale(1.04); }
+  to { transform: translate3d(-2%, -1.5%, 0) scale(1.12); }
+}
 .hero-shade { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(11, 18, 48, .25), rgba(11, 18, 48, .78) 75%), linear-gradient(180deg, rgba(11, 18, 48, .45), rgba(11, 18, 48, .15) 40%, rgba(11, 18, 48, .85)); }
-.hero-inner { width: min(100%, 980px); }
+.hero-inner { width: min(100%, 980px); will-change: transform, opacity; }
 .hero-glass {
   width: 100%; padding: clamp(1.75rem, 4vw, 3.5rem) clamp(1.25rem, 4vw, 3.5rem);
   text-align: center; border-radius: 28px;
