@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aztronix Technologies builds, modernises and runs business software: web applications, APIs, cloud migration, AI integration, DevOps, and ready-to-deploy HR, billing, inventory and approval products.">
+  <meta name="theme-color" content="#0b1230">
+  <title>Aztronix Technologies | Software that runs your business</title>
+  <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="header-bar">
+      <a class="brand" href="#top" aria-label="Aztronix Technologies home">
+        <img src="assets/images/mark.svg" alt="" width="36" height="36">
+        <span>AZTRONIX<small>TECHNOLOGIES</small></span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li class="has-mega">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-services">Services <i class="chev" aria-hidden="true"></i></button>
+            <div class="mega" id="mega-services">
+              <div class="mega-col">
+                <p class="mega-label">Build</p>
+                <a href="#svc-webapp" data-service-link="webapp"><svg><use href="#i-app"/></svg><span><strong>Web Application Development</strong><small>Custom apps around your workflow</small></span></a>
+                <a href="#svc-api" data-service-link="api"><svg><use href="#i-api"/></svg><span><strong>Web API</strong><small>Connect every system you use</small></span></a>
+                <a href="#svc-ui" data-service-link="ui"><svg><use href="#i-ui"/></svg><span><strong>UI Development</strong><small>Fast, accessible interfaces</small></span></a>
+                <a href="#svc-db" data-service-link="db"><svg><use href="#i-db"/></svg><span><strong>Database Development</strong><small>Models, tuning and migration</small></span></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-label">Modernise</p>
+                <a href="#svc-legacy" data-service-link="legacy"><svg><use href="#i-legacy"/></svg><span><strong>Legacy Modernization</strong><small>Move old systems forward safely</small></span></a>
+                <a href="#svc-cloud" data-service-link="cloud"><svg><use href="#i-cloud"/></svg><span><strong>Cloud Migration</strong><small>Plan, move and optimise</small></span></a>
+                <a href="#svc-ai" data-service-link="ai"><svg><use href="#i-ai"/></svg><span><strong>AI Integration</strong><small>AI inside your real workflows</small></span></a>
+              </div>
+              <div class="mega-col">
+                <p class="mega-label">Operate</p>
+                <a href="#svc-maint" data-service-link="maint"><svg><use href="#i-maint"/></svg><span><strong>Application Maintenance</strong><small>Patches, fixes and support</small></span></a>
+                <a href="#svc-auto" data-service-link="auto"><svg><use href="#i-auto"/></svg><span><strong>Automation</strong><small>Remove repetitive manual work</small></span></a>
+                <a href="#svc-devops" data-service-link="devops"><svg><use href="#i-devops"/></svg><span><strong>DevOps Services</strong><small>Reliable releases, every time</small></span></a>
+              </div>
+            </div>
+          </li>
+          <li class="has-mega">
+            <button type="button" class="nav-trigger" aria-expanded="false" aria-controls="mega-products">Products <i class="chev" aria-hidden="true"></i></button>
+            <div class="mega mega-sm" id="mega-products">
+              <div class="mega-col">
+                <a href="#products" data-product-link="0"><svg class="tint-hr"><use href="#i-hr"/></svg><span><strong>HR &amp; Employee Management</strong><small>People, attendance and leave</small></span></a>
+                <a href="#products" data-product-link="1"><svg class="tint-bill"><use href="#i-bill"/></svg><span><strong>Billing &amp; Invoice Management</strong><small>Quotes, invoices and payments</small></span></a>
+                <a href="#products" data-product-link="2"><svg class="tint-inv"><use href="#i-box"/></svg><span><strong>Inventory Management</strong><small>Stock across every location</small></span></a>
+                <a href="#products" data-product-link="3"><svg class="tint-flow"><use href="#i-flow"/></svg><span><strong>Approval Workflow System</strong><small>Rules, approvals and audit trail</small></span></a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta magnetic" href="#contact">Get a quote <svg><use href="#i-arrow"/></svg></a>
+      </nav>
+
+      <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" muted loop playsinline preload="metadata" poster="assets/images/hero.webp">
+          <source src="assets/video/aztronix-hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+      </div>
+
+      <div class="hero-inner">
+      <div class="hero-glass">
+        <p class="hero-tag reveal-up">#AtoZTechnology</p>
+        <h1 id="hero-title" class="split-words">Software that <span class="marker">runs</span> your business.</h1>
+        <p class="hero-sub reveal-up">Web applications, APIs, cloud, automation and AI, designed, built and maintained by one accountable team.</p>
+        <div class="hero-actions reveal-up">
+          <a class="btn btn-primary magnetic" href="#contact">Get a quote <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-glass magnetic" href="#services">Explore services <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      </div>
+
+      <button class="hero-pause" type="button" aria-label="Pause background video"><span aria-hidden="true"></span></button>
+      <a class="scroll-cue" href="#path" aria-label="Scroll to the next section"><span></span></a>
+    </section>
+
+    <!-- ============ TECH MARQUEE ============ -->
+    <div class="marquee" aria-label="Technologies we work with">
+      <div class="marquee-track">
+        <ul>
+          <li>.NET</li><li>Node.js</li><li>React</li><li>Angular</li><li>Python</li><li>SQL Server</li><li>PostgreSQL</li><li>Azure</li><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>OpenAI &amp; LLMs</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>.NET</li><li>Node.js</li><li>React</li><li>Angular</li><li>Python</li><li>SQL Server</li><li>PostgreSQL</li><li>Azure</li><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>OpenAI &amp; LLMs</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ PATH (PROCESS SUMMARY) ============ -->
+    <section class="section path" id="path" aria-labelledby="path-title">
+      <div class="wrap">
+        <h2 id="path-title" class="section-title center fade-up">Your clear path from idea to <span class="grad">running software</span></h2>
+        <div class="path-grid">
+          <svg class="path-line" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true"><path d="M0 10 H1000"/></svg>
+          <article class="path-step">
+            <span class="path-num">01</span>
+            <div class="path-icon"><svg><use href="#i-chat"/></svg></div>
+            <h3>Discover</h3>
+            <p>We learn how your business works today and agree what success looks like.</p>
+          </article>
+          <article class="path-step">
+            <span class="path-num">02</span>
+            <div class="path-icon"><svg><use href="#i-map"/></svg></div>
+            <h3>Plan</h3>
+            <p>A written scope with priorities, architecture, milestones and a fixed estimate.</p>
+          </article>
+          <article class="path-step">
+            <span class="path-num">03</span>
+            <div class="path-icon"><svg><use href="#i-code"/></svg></div>
+            <h3>Build</h3>
+            <p>Short iterations with working demos, so you review real software as it takes shape.</p>
+          </article>
+          <article class="path-step">
+            <span class="path-num">04</span>
+            <div class="path-icon"><svg><use href="#i-rocket"/></svg></div>
+            <h3>Launch &amp; support</h3>
+            <p>Tested release, handover documentation and ongoing maintenance when you need it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PINNED PILLARS ============ -->
+    <section class="pillars" id="services" aria-labelledby="services-title">
+      <div class="pillars-pin">
+        <div class="wrap pillars-inner">
+          <div class="pillars-left">
+            <p class="eyebrow">Services</p>
+            <h2 id="services-title" class="visually-hidden">Our services</h2>
+            <ol class="pillar-words">
+              <li class="is-active"><button type="button" data-pillar="0">Build</button></li>
+              <li><button type="button" data-pillar="1">Modernise</button></li>
+              <li><button type="button" data-pillar="2">Operate</button></li>
+            </ol>
+            <div class="pillar-meter" aria-hidden="true"><span></span></div>
+          </div>
+
+          <div class="pillars-right">
+            <div class="pillar-panel is-active" data-panel="0">
+              <p class="pillar-lede">New software, built around the way your teams actually work.</p>
+              <div class="svc-list">
+                <article class="svc" id="svc-webapp" data-svc="webapp">
+                  <div class="svc-icon"><svg><use href="#i-app"/></svg></div>
+                  <div><h3>Web Application Development</h3><p>Custom, secure web applications for customers, partners and internal teams.</p>
+                  <ul><li>Customer &amp; partner portals</li><li>Internal tools and dashboards</li><li>Multi-tenant SaaS platforms</li></ul></div>
+                </article>
+                <article class="svc" id="svc-api" data-svc="api">
+                  <div class="svc-icon"><svg><use href="#i-api"/></svg></div>
+                  <div><h3>Web API</h3><p>Clean, documented APIs that let your systems and partners talk to each other.</p>
+                  <ul><li>REST &amp; GraphQL APIs</li><li>Third-party integrations</li><li>Auth, versioning and docs</li></ul></div>
+                </article>
+                <article class="svc" id="svc-ui" data-svc="ui">
+                  <div class="svc-icon"><svg><use href="#i-ui"/></svg></div>
+                  <div><h3>UI Development</h3><p>Responsive, accessible interfaces that are quick to load and easy to use.</p>
+                  <ul><li>Responsive front-ends</li><li>Design systems &amp; components</li><li>Accessibility &amp; performance</li></ul></div>
+                </article>
+                <article class="svc" id="svc-db" data-svc="db">
+                  <div class="svc-icon"><svg><use href="#i-db"/></svg></div>
+                  <div><h3>Database Development</h3><p>Reliable data foundations that stay fast as your business grows.</p>
+                  <ul><li>Schema design &amp; modelling</li><li>Query &amp; performance tuning</li><li>Reporting and data migration</li></ul></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="pillar-panel" data-panel="1">
+              <p class="pillar-lede">Move older systems forward without stopping the business.</p>
+              <div class="svc-list">
+                <article class="svc" id="svc-legacy" data-svc="legacy">
+                  <div class="svc-icon"><svg><use href="#i-legacy"/></svg></div>
+                  <div><h3>Legacy Application Modernization</h3><p>Re-platform ageing applications step by step, keeping what works.</p>
+                  <ul><li>Code &amp; architecture assessment</li><li>Incremental re-platforming</li><li>Feature-parity testing</li></ul></div>
+                </article>
+                <article class="svc" id="svc-cloud" data-svc="cloud">
+                  <div class="svc-icon"><svg><use href="#i-cloud"/></svg></div>
+                  <div><h3>Cloud Migration</h3><p>A planned move to the cloud with clear costs, security and rollback.</p>
+                  <ul><li>Readiness assessment &amp; plan</li><li>Re-host or re-architect</li><li>Cost &amp; security optimisation</li></ul></div>
+                </article>
+                <article class="svc" id="svc-ai" data-svc="ai">
+                  <div class="svc-icon"><svg><use href="#i-ai"/></svg></div>
+                  <div><h3>AI Integration</h3><p>Practical AI features placed inside the tools your teams already use.</p>
+                  <ul><li>Assistants grounded in your data</li><li>Document &amp; data extraction</li><li>AI steps in existing workflows</li></ul></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="pillar-panel" data-panel="2">
+              <p class="pillar-lede">Keep software healthy, automated and shipping reliably.</p>
+              <div class="svc-list">
+                <article class="svc" id="svc-maint" data-svc="maint">
+                  <div class="svc-icon"><svg><use href="#i-maint"/></svg></div>
+                  <div><h3>Application Maintenance</h3><p>Ongoing care for the applications your business depends on.</p>
+                  <ul><li>Bug fixes &amp; enhancements</li><li>Security patches &amp; upgrades</li><li>Monitoring &amp; agreed response times</li></ul></div>
+                </article>
+                <article class="svc" id="svc-auto" data-svc="auto">
+                  <div class="svc-icon"><svg><use href="#i-auto"/></svg></div>
+                  <div><h3>Automation</h3><p>Replace repetitive manual steps with dependable automated workflows.</p>
+                  <ul><li>Workflow &amp; approval automation</li><li>Scheduled jobs &amp; integrations</li><li>Automated reporting</li></ul></div>
+                </article>
+                <article class="svc" id="svc-devops" data-svc="devops">
+                  <div class="svc-icon"><svg><use href="#i-devops"/></svg></div>
+                  <div><h3>DevOps Services</h3><p>A repeatable path from a code change to a safe production release.</p>
+                  <ul><li>CI/CD pipelines</li><li>Containers &amp; infrastructure as code</li><li>Logging, monitoring &amp; alerts</li></ul></div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATEMENT (SCROLL FILL) ============ -->
+    <section class="statement" aria-label="Our approach">
+      <div class="wrap">
+        <p class="fill-text">Growing businesses don't need more software. They need the right software, built around how they work, connected to what they already use, and looked after long after launch.</p>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS (APP GRID) ============ -->
+    <section class="section products" id="products" aria-labelledby="products-title">
+      <div class="curve-top" aria-hidden="true"></div>
+      <div class="wrap">
+        <div class="center fade-up">
+          <p class="eyebrow">Products</p>
+          <h2 id="products-title" class="section-title">Ready-made apps for your <span class="hand">daily <svg class="scribble" viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 40 4, 90 4, 120 10 S 180 16, 197 6"/></svg></span> operations</h2>
+          <p class="section-sub">Start from a working product, then tailor it to your process. No long build before you see value.</p>
+        </div>
+
+        <div class="app-grid" role="tablist" aria-label="Products">
+          <button class="app-tile is-active" role="tab" aria-selected="true" aria-controls="prod-panel" data-product="0">
+            <span class="app-icon tint-hr"><svg><use href="#i-hr"/></svg></span><span>HR &amp; Employee<br>Management</span>
+          </button>
+          <button class="app-tile" role="tab" aria-selected="false" aria-controls="prod-panel" data-product="1" tabindex="-1">
+            <span class="app-icon tint-bill"><svg><use href="#i-bill"/></svg></span><span>Billing &amp; Invoice<br>Management</span>
+          </button>
+          <button class="app-tile" role="tab" aria-selected="false" aria-controls="prod-panel" data-product="2" tabindex="-1">
+            <span class="app-icon tint-inv"><svg><use href="#i-box"/></svg></span><span>Inventory<br>Management</span>
+          </button>
+          <button class="app-tile" role="tab" aria-selected="false" aria-controls="prod-panel" data-product="3" tabindex="-1">
+            <span class="app-icon tint-flow"><svg><use href="#i-flow"/></svg></span><span>Approval<br>Workflow System</span>
+          </button>
+        </div>
+
+        <div class="prod-stage" id="prod-panel" role="tabpanel" aria-live="polite">
+          <!-- 0 HR -->
+          <div class="prod is-active" data-prod="0">
+            <div class="prod-copy">
+              <h3>HR &amp; Employee Management</h3>
+              <p>One place for employee records, attendance, leave and onboarding, so HR spends less time on spreadsheets.</p>
+              <ul class="checks"><li>Employee profiles &amp; documents</li><li>Attendance and leave requests</li><li>Onboarding checklists</li><li>Payroll-ready monthly reports</li></ul>
+              <a class="text-link" href="#contact" data-prefill="HR & Employee Management System">Request a demo <svg><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock" aria-hidden="true">
+              <div class="mock-top"><i></i><i></i><i></i><span>People</span></div>
+              <div class="mock-body">
+                <div class="mock-kpis"><b><em>Present</em>92%</b><b><em>On leave</em>6</b><b><em>New joiners</em>3</b></div>
+                <div class="mock-rows"><span><i class="av"></i>Design team<em class="pill ok">Approved</em></span><span><i class="av"></i>Leave · 2 days<em class="pill wait">Pending</em></span><span><i class="av"></i>Onboarding · Week 1<em class="pill ok">On track</em></span></div>
+              </div>
+            </div>
+          </div>
+          <!-- 1 Billing -->
+          <div class="prod" data-prod="1">
+            <div class="prod-copy">
+              <h3>Billing &amp; Invoice Management</h3>
+              <p>Go from quote to paid invoice with fewer clicks, and always know what is outstanding.</p>
+              <ul class="checks"><li>Quotes that convert to invoices</li><li>Recurring and tax-ready invoices</li><li>Payment tracking &amp; reminders</li><li>Revenue and receivables reports</li></ul>
+              <a class="text-link" href="#contact" data-prefill="Billing & Invoice Management">Request a demo <svg><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock" aria-hidden="true">
+              <div class="mock-top"><i></i><i></i><i></i><span>Invoices</span></div>
+              <div class="mock-body">
+                <div class="mock-chart"><b style="--h:40%"></b><b style="--h:62%"></b><b style="--h:48%"></b><b style="--h:75%"></b><b style="--h:58%"></b><b style="--h:86%"></b><b style="--h:70%"></b></div>
+                <div class="mock-rows"><span>INV-1042<em class="pill ok">Paid</em></span><span>INV-1043<em class="pill wait">Due in 5 days</em></span></div>
+              </div>
+            </div>
+          </div>
+          <!-- 2 Inventory -->
+          <div class="prod" data-prod="2">
+            <div class="prod-copy">
+              <h3>Inventory Management</h3>
+              <p>Track stock across warehouses and stores in real time and reorder before you run out.</p>
+              <ul class="checks"><li>Multi-location stock levels</li><li>Purchase orders &amp; receiving</li><li>Low-stock alerts</li><li>Barcode-friendly stock moves</li></ul>
+              <a class="text-link" href="#contact" data-prefill="Inventory Management">Request a demo <svg><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock" aria-hidden="true">
+              <div class="mock-top"><i></i><i></i><i></i><span>Stock</span></div>
+              <div class="mock-body">
+                <div class="mock-stock"><span>Warehouse A<b style="--w:82%"></b></span><span>Warehouse B<b style="--w:54%"></b></span><span>Store 1<b class="low" style="--w:18%"></b></span></div>
+                <div class="mock-rows"><span>Store 1 · Item 204<em class="pill bad">Low stock</em></span><span>PO-318<em class="pill ok">Received</em></span></div>
+              </div>
+            </div>
+          </div>
+          <!-- 3 Approvals -->
+          <div class="prod" data-prod="3">
+            <div class="prod-copy">
+              <h3>Approval Workflow System</h3>
+              <p>Route purchase, expense and document approvals through clear rules, with a full audit trail.</p>
+              <ul class="checks"><li>Multi-level approval chains</li><li>Configurable rules &amp; limits</li><li>Email &amp; in-app notifications</li><li>Complete audit history</li></ul>
+              <a class="text-link" href="#contact" data-prefill="Approval Workflow System">Request a demo <svg><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="mock" aria-hidden="true">
+              <div class="mock-top"><i></i><i></i><i></i><span>Approvals</span></div>
+              <div class="mock-body">
+                <div class="mock-flow"><span class="done">Request</span><i></i><span class="done">Manager</span><i></i><span class="now">Finance</span><i></i><span>Done</span></div>
+                <div class="mock-rows"><span>Purchase request · #88<em class="pill wait">With finance</em></span><span>Expense claim · #87<em class="pill ok">Approved</em></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="mock-note">Screens are illustrations.</p>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="numbers" aria-label="Aztronix at a glance">
+      <div class="wrap numbers-grid">
+        <div class="num"><strong data-count="10">0</strong><span>Core services</span></div>
+        <div class="num"><strong data-count="4">0</strong><span>Ready-made products</span></div>
+        <div class="num"><strong data-count="3">0</strong><span>Delivery pillars</span></div>
+        <div class="num"><strong data-count="1">0</strong><span>Accountable team</span></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-media">
+          <img class="parallax-img" src="assets/images/studio.webp" width="1050" height="700" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">About Aztronix</p>
+          <h2 id="about-title" class="section-title">A to Z of technology, <span class="grad">under one roof.</span></h2>
+          <p>Aztronix Technologies designs, builds and runs business software for growing companies. We work as a long-term technology partner: one team that understands your systems, from the first scope to everyday support.</p>
+          <p class="origin">A to Z Technology, Research Operation, Innovation &amp; Excellence</p>
+          <ul class="values">
+            <li><svg><use href="#i-check"/></svg><span><strong>Clear scope, clear price.</strong> You know what you get before work begins.</span></li>
+            <li><svg><use href="#i-check"/></svg><span><strong>Working software early.</strong> Regular demos, not long silences.</span></li>
+            <li><svg><use href="#i-check"/></svg><span><strong>Here after launch.</strong> Maintenance and support when you need it.</span></li>
+          </ul>
+          <a class="btn btn-dark magnetic" href="https://github.com/aztronix-git" target="_blank" rel="noopener">See our GitHub <svg><use href="#i-github"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DELIVERY REEL ============ -->
+    <section class="reel" aria-labelledby="reel-title">
+      <div class="wrap reel-grid">
+        <div class="fade-up">
+          <p class="eyebrow light">DevOps in practice</p>
+          <h2 id="reel-title" class="section-title light">Every change, built, verified and released the same way.</h2>
+          <p class="light-p">Automated pipelines mean fewer surprises on release day and a quick, safe rollback if something goes wrong.</p>
+        </div>
+        <figure class="reel-frame">
+          <video controls playsinline preload="none" poster="assets/images/delivery-poster.webp" aria-label="Silent animation of a release pipeline">
+            <source src="assets/video/aztronix-delivery.mp4" type="video/mp4">
+          </video>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="fade-up">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title" class="section-title">Everything you need to know</h2>
+          <p class="section-sub left">Can't find an answer? <a href="#contact">Send us your question.</a></p>
+        </div>
+        <div class="accordion">
+          <div class="acc-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Can you take on just one part of a project?<i aria-hidden="true"></i></button></h3>
+            <div class="acc-panel" id="faq-1" role="region" aria-labelledby="faq-1-btn"><p>Yes. We regularly join existing projects for a single service, such as an API, a cloud migration or a DevOps pipeline, and work alongside your in-house team.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">Can your products be customised for our process?<i aria-hidden="true"></i></button></h3>
+            <div class="acc-panel" id="faq-2" role="region" aria-labelledby="faq-2-btn"><p>Yes. The HR, billing, inventory and approval products are a working starting point. We adapt fields, rules, reports and integrations to the way your business runs.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">How do you estimate timelines and costs?<i aria-hidden="true"></i></button></h3>
+            <div class="acc-panel" id="faq-3" role="region" aria-labelledby="faq-3-btn"><p>We start from your brief, agree the scope and priorities with you, and then give a written estimate with milestones before any work begins.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Can you modernise a system that is still in daily use?<i aria-hidden="true"></i></button></h3>
+            <div class="acc-panel" id="faq-4" role="region" aria-labelledby="faq-4-btn"><p>Yes. We modernise in stages, running old and new side by side where needed, so your teams can keep working while each part is replaced and tested.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Do you provide support after launch?<i aria-hidden="true"></i></button></h3>
+            <div class="acc-panel" id="faq-5" role="region" aria-labelledby="faq-5-btn"><p>Yes. Application maintenance is one of our core services: fixes, security updates, monitoring and small enhancements on an agreed plan.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-card">
+        <div class="contact-copy">
+          <p class="eyebrow light">Get a quote</p>
+          <h2 id="contact-title" class="section-title light">Tell us what you're <span class="hand light">building.</span></h2>
+          <p class="light-p">Share a few details and download a ready-to-send project brief. We use it to come back with a clear scope and estimate.</p>
+          <a class="contact-gh" href="https://github.com/aztronix-git" target="_blank" rel="noopener"><svg><use href="#i-github"/></svg> github.com/aztronix-git</a>
+        </div>
+        <form class="brief-form" id="brief-form" novalidate>
+          <div class="field-row">
+            <div class="field"><input id="f-name" name="name" autocomplete="name" maxlength="100" required placeholder=" "><label for="f-name">Your name</label></div>
+            <div class="field"><input id="f-email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder=" "><label for="f-email">Work email</label></div>
+          </div>
+          <div class="field">
+            <select id="f-service" name="service" required>
+              <option value="" disabled selected hidden></option>
+              <optgroup label="Services">
+                <option>Web Application Development</option><option>Web API</option><option>Legacy Application Modernization</option><option>Application Maintenance</option><option>Cloud Migration</option><option>Database Development</option><option>UI Development</option><option>Automation</option><option>AI Integration</option><option>DevOps Services</option>
+              </optgroup>
+              <optgroup label="Products">
+                <option>HR &amp; Employee Management System</option><option>Billing &amp; Invoice Management</option><option>Inventory Management</option><option>Approval Workflow System</option>
+              </optgroup>
+              <option>Not sure yet</option>
+            </select>
+            <label for="f-service">What do you need?</label>
+          </div>
+          <div class="field"><textarea id="f-details" name="details" rows="4" maxlength="3000" required placeholder=" "></textarea><label for="f-details">Project details and timeline</label></div>
+          <button class="btn btn-primary btn-block magnetic" type="submit">Download project brief <svg><use href="#i-arrow"/></svg></button>
+          <p class="form-status" role="status"></p>
+          <p class="form-note">The brief is saved as a text file on your device. Nothing is sent.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Aztronix Technologies home">
+          <img src="assets/images/mark.svg" alt="" width="36" height="36">
+          <span>AZTRONIX<small>TECHNOLOGIES</small></span>
+        </a>
+        <p>Software that runs your business: built, modernised and operated by one team.</p>
+        <a class="footer-gh" href="https://github.com/aztronix-git" target="_blank" rel="noopener" aria-label="Aztronix on GitHub"><svg><use href="#i-github"/></svg></a>
+      </div>
+      <div>
+        <p class="footer-h">Services</p>
+        <ul>
+          <li><a href="#svc-webapp" data-service-link="webapp">Web Application Development</a></li>
+          <li><a href="#svc-api" data-service-link="api">Web API</a></li>
+          <li><a href="#svc-legacy" data-service-link="legacy">Legacy Modernization</a></li>
+          <li><a href="#svc-maint" data-service-link="maint">Application Maintenance</a></li>
+          <li><a href="#svc-cloud" data-service-link="cloud">Cloud Migration</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-h">&nbsp;</p>
+        <ul>
+          <li><a href="#svc-db" data-service-link="db">Database Development</a></li>
+          <li><a href="#svc-ui" data-service-link="ui">UI Development</a></li>
+          <li><a href="#svc-auto" data-service-link="auto">Automation</a></li>
+          <li><a href="#svc-ai" data-service-link="ai">AI Integration</a></li>
+          <li><a href="#svc-devops" data-service-link="devops">DevOps Services</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-h">Products</p>
+        <ul>
+          <li><a href="#products" data-product-link="0">HR &amp; Employee Management</a></li>
+          <li><a href="#products" data-product-link="1">Billing &amp; Invoices</a></li>
+          <li><a href="#products" data-product-link="2">Inventory Management</a></li>
+          <li><a href="#products" data-product-link="3">Approval Workflows</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>&copy; <span id="year">2026</span> Aztronix Technologies. All rights reserved.</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ============ ICON SPRITE ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+      <symbol id="i-app" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M8 13h5M8 16h8"/></symbol>
+      <symbol id="i-api" viewBox="0 0 24 24"><path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+      <symbol id="i-ui" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></symbol>
+      <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"/></symbol>
+      <symbol id="i-legacy" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8M21 3v5h-5M21 12a9 9 0 0 1-15.5 6.2L3 16M3 21v-5h5"/></symbol>
+      <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5H7Z"/><path d="M12 15V10M9.5 12.5 12 10l2.5 2.5"/></symbol>
+      <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8L12 3ZM18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1Z"/></symbol>
+      <symbol id="i-maint" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3.6 17.2a1.9 1.9 0 0 0 2.7 2.7l5.7-5.7a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.4-.4-.4-2.4 2.8-2.2Z"/></symbol>
+      <symbol id="i-auto" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+      <symbol id="i-devops" viewBox="0 0 24 24"><path d="M12 12c-2-2.7-3.6-4-5.5-4a4 4 0 0 0 0 8c1.9 0 3.5-1.3 5.5-4Zm0 0c2 2.7 3.6 4 5.5 4a4 4 0 0 0 0-8c-1.9 0-3.5 1.3-5.5 4Z"/></symbol>
+      <symbol id="i-hr" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.5 6-5.5s5.4 2.1 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.5c2.6 0 4.4 1.8 5 4.5"/></symbol>
+      <symbol id="i-bill" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3 3.5 7.5v9L12 21l8.5-4.5v-9L12 3Z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></symbol>
+      <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="6" rx="1.5"/><rect x="14" y="15" width="7" height="6" rx="1.5"/><path d="M6.5 9v3.5a2 2 0 0 0 2 2H14M16.5 6.5l1.5 1.5 3-3"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m9 10-2 2 2 2M15 10l2 2-2 2M13 9l-2 6"/></symbol>
+      <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M14 4c3-1 5.5-1 6-1 0 .5 0 3-1 6l-6 6-4-4 5-7ZM9 11l-4 1-2 3 4 1M13 15l-1 4-3 2-1-4M15.5 8.5h.01"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.7 2.7L16.5 9.5"/></symbol>
+      <symbol id="i-github" viewBox="0 0 24 24"><path class="fill" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Libraries (pinned versions) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/motion.js"></script>
+</body>
+</html>
