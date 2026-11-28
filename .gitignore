@@ -1,0 +1,11 @@
+# Internal notes and Office lock files
+Note/
+~$*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+node_modules/
